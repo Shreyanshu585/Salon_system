@@ -21,11 +21,11 @@ public class KeycloakService {
     private static final String TOKEN_URL = KEYCLOAK_BASE_URL + "/realms/master/protocol/openid-connect/token";
 
     private static final String CLIENT_ID = "salon-booking-client";
-    private static final String CLIENT_SECRET = "g3nFWIDLGuwiSsYf3ar57m5HAXzHHMCQ";
+    private static final String CLIENT_SECRET = "secret";
     private static final String GRANT_TYPE = "password";
     private static final String scope = "openid profile email";
     private static final String username = "shree";
-    private static final String password = "admin";
+    private static final String password = "password";
     private static final String clientId = "7f1acfc8-6f27-4719-95b0-431f1606deea";
 
 
